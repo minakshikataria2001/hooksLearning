@@ -1,10 +1,12 @@
 import logoDark from "./logo-dark.svg";
 import logoLight from "./logo-light.svg";
-
+import {Counter} from "../Components/Counter";
+import { NameForm } from "~/Components/NameForm";
 export function Welcome() {
   return (
     <>
-    hey
+    <Counter />
+    <NameForm />
     </>
   );
 }
